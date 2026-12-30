@@ -1,0 +1,32 @@
+{
+  "model": "fm_d2net_s780",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "MMA_3px",
+  "value": 0.87750244140625,
+  "baseline": 0.004067928064614534,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2041
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 18:55:14",
+  "extra": {
+    "params": 388858,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 8,
+    "mutual_matches": 174.8000030517578,
+    "simple_reference": 0.004067928064614534,
+    "train_min": 5.8,
+    "peak_vram_gb": 0.85,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.5202776512503624,
+  "last10_loss": 0.3081468329330285,
+  "steps": 6000,
+  "gpu_h": 0.096,
+  "end": "2026-12-30 19:01:00"
+}
