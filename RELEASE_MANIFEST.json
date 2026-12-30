@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_d2net_model.pth",
+      "run": "fm_d2net",
+      "sha256": "438d8af1f456f829e8c5d3853d0f540c60678ac0ebf8a89da70f87f83a79d15d",
+      "mb": 1.6
+    }
+  ]
+}
